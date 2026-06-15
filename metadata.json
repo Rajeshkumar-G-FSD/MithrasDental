@@ -1,0 +1,6 @@
+{
+  "name": "Mithra's Dental S",
+  "description": "Complete dental care, cosmetic dentistry, teeth whitening, implants, and family dental services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
